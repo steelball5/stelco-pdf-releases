@@ -1,6 +1,6 @@
 {
-  "notes": "Measuring tool, and the app now updates itself when it opens.",
-  "sha256": "674eaa511f834b41557a3f5b15d376e684e0cbbb7f77c9c2889d20722ac6659e",
-  "version": "0.3.0",
-  "file": "Stelco-PDF_0.3.0_x64-setup.exe"
+  "notes": "Share button (link for big PDFs), measuring tool, automatic updates.",
+  "file": "Stelco-PDF_0.4.0_x64-setup.exe",
+  "version": "0.4.0",
+  "sha256": "39800d9c0847ffbc01c658f578d5ec92b3b5d2c09844445f33b2898c3badbe54"
 }
