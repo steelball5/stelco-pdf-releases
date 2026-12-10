@@ -1,6 +1,6 @@
 {
-  "version": "0.2.0",
-  "file": "Stelco-PDF_0.2.0_x64-setup.exe",
-  "sha256": "f55344b4a64f6ada099d5c1928fa873b33a4586a666fddafa08823958cfc3403",
-  "notes": ""
+  "notes": "Measuring tool, and the app now updates itself when it opens.",
+  "sha256": "674eaa511f834b41557a3f5b15d376e684e0cbbb7f77c9c2889d20722ac6659e",
+  "version": "0.3.0",
+  "file": "Stelco-PDF_0.3.0_x64-setup.exe"
 }
