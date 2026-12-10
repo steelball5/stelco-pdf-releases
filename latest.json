@@ -1,6 +1,6 @@
 {
-  "notes": "Share button (link for big PDFs), measuring tool, automatic updates.",
-  "file": "Stelco-PDF_0.4.0_x64-setup.exe",
-  "version": "0.4.0",
-  "sha256": "39800d9c0847ffbc01c658f578d5ec92b3b5d2c09844445f33b2898c3badbe54"
+  "notes": "Click-by-click measuring, Count tool, drawing Overlay.",
+  "sha256": "7fb66992c1847074a7c2042e0b49e181c277a2ce0acc122b8662048ca76de701",
+  "file": "Stelco-PDF_0.5.0_x64-setup.exe",
+  "version": "0.5.0"
 }
