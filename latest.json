@@ -1,6 +1,6 @@
 {
-  "version": "0.6.1",
-  "file": "Stelco-PDF_0.6.1_x64-setup.exe",
-  "notes": "Filled-in forms now print with what you typed, without saving first.",
-  "sha256": "86dc24688d957f256721430f17fa4ce2866127e040ff11dc34d11d3e78963ed4"
+  "sha256": "1f85f0f54d32c8bf757331f4171bb5437ad146fbd3b096e700a0e3ccfe0f5461",
+  "file": "Stelco-PDF_0.7.0_x64-setup.exe",
+  "notes": "Rotate Left and Rotate Right buttons.",
+  "version": "0.7.0"
 }
