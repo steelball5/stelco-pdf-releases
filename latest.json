@@ -1,6 +1,6 @@
 {
-  "sha256": "2a117035c89236cf4ec97d8c6bb2dee42596dba1a4d2c51a2bbf6bf6d04e01d1",
-  "notes": "Area tool (square footage), click-by-click measuring, Count, Overlay.",
-  "version": "0.6.0",
-  "file": "Stelco-PDF_0.6.0_x64-setup.exe"
+  "version": "0.6.1",
+  "file": "Stelco-PDF_0.6.1_x64-setup.exe",
+  "notes": "Filled-in forms now print with what you typed, without saving first.",
+  "sha256": "86dc24688d957f256721430f17fa4ce2866127e040ff11dc34d11d3e78963ed4"
 }
