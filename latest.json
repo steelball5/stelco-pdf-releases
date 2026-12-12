@@ -1,6 +1,6 @@
 {
-  "sha256": "1f85f0f54d32c8bf757331f4171bb5437ad146fbd3b096e700a0e3ccfe0f5461",
-  "file": "Stelco-PDF_0.7.0_x64-setup.exe",
-  "notes": "Rotate Left and Rotate Right buttons.",
-  "version": "0.7.0"
+  "sha256": "ec7c4bb573935ee79e5728d14fae8f24a551ac4ec370729fb7c7b299013450d5",
+  "file": "Stelco-PDF_0.10.0_x64-setup.exe",
+  "notes": "Share now works: Windows Share, Email it, Copy the file, and Get a link (OneDrive). This week's Stelco Spark shows at the top.",
+  "version": "0.10.0"
 }
