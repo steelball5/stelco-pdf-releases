@@ -1,6 +1,6 @@
 {
-  "notes": "Count marks are now see-through so you can see the drawing underneath.",
-  "file": "Stelco-PDF_0.10.2_x64-setup.exe",
-  "sha256": "83e76b36826ae669c806d402340548c386fba4b319b0f8e484e6e521f922b507",
-  "version": "0.10.2"
+  "notes": "Count marks are now a see-through circle without the check mark.",
+  "file": "Stelco-PDF_0.10.3_x64-setup.exe",
+  "sha256": "c91d6cc8689a506838e27b1ae2b6c79e7de5248c07001e5d2e7604b93a76932e",
+  "version": "0.10.3"
 }
