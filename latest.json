@@ -1,6 +1,6 @@
 {
-  "sha256": "2aafbb0ab3f997e6eb97c0f73a04d25ad925a0bf3c42c13b4feb96416743964d",
-  "file": "Stelco-PDF_0.11.0_x64-setup.exe",
-  "notes": "Compress PDF on the new More menu makes a smaller copy of a drawing set for email. Scanned and printed-to-PDF sheets look sharper, and a big set no longer runs the viewer out of memory.",
-  "version": "0.11.0"
+  "sha256": "2fc07b4590086bdad722da4d5da6b6cfcb4ad1652a2d3bde66b98ab3b1d89a19",
+  "file": "Stelco-PDF_0.11.1_x64-setup.exe",
+  "notes": "The toolbar always shows Update and More. Share > Email opens the draft in Outlook. Compress handles large plan sets.",
+  "version": "0.11.1"
 }
