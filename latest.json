@@ -1,6 +1,6 @@
 {
-  "notes": "Email PDF now opens a draft in the new Outlook (Outlook on the web) with the PDF attached. Share > Get a link added.",
-  "file": "Stelco-PDF_0.10.1_x64-setup.exe",
-  "sha256": "9c76a9fe56dc9ad125d33e03d7929814bfe3e6203c2f7a0430e38bfce199c5ee",
-  "version": "0.10.1"
+  "notes": "Count marks are now see-through so you can see the drawing underneath.",
+  "file": "Stelco-PDF_0.10.2_x64-setup.exe",
+  "sha256": "83e76b36826ae669c806d402340548c386fba4b319b0f8e484e6e521f922b507",
+  "version": "0.10.2"
 }
