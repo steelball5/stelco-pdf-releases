@@ -1,6 +1,6 @@
 {
-  "sha256": "ec7c4bb573935ee79e5728d14fae8f24a551ac4ec370729fb7c7b299013450d5",
-  "file": "Stelco-PDF_0.10.0_x64-setup.exe",
-  "notes": "Share now works: Windows Share, Email it, Copy the file, and Get a link (OneDrive). This week's Stelco Spark shows at the top.",
-  "version": "0.10.0"
+  "notes": "Email PDF now opens a draft in the new Outlook (Outlook on the web) with the PDF attached. Share > Get a link added.",
+  "file": "Stelco-PDF_0.10.1_x64-setup.exe",
+  "sha256": "9c76a9fe56dc9ad125d33e03d7929814bfe3e6203c2f7a0430e38bfce199c5ee",
+  "version": "0.10.1"
 }
