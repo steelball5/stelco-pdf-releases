@@ -1,6 +1,6 @@
 {
-  "sha256": "2fc07b4590086bdad722da4d5da6b6cfcb4ad1652a2d3bde66b98ab3b1d89a19",
-  "file": "Stelco-PDF_0.11.1_x64-setup.exe",
-  "notes": "The toolbar always shows Update and More. Share > Email opens the draft in Outlook. Compress handles large plan sets.",
-  "version": "0.11.1"
+  "sha256": "fadccddfd83171203cbfd024e89ef535639be8755b6c441c4ee8c50f0f14ee76",
+  "file": "Stelco-PDF_0.11.2_x64-setup.exe",
+  "notes": "Line-thickness slider for measure, area and count marks; lines stay thin when you zoom in; Print can now send the chosen paper size (like 30x42) straight to the printer.",
+  "version": "0.11.2"
 }
