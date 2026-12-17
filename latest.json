@@ -1,6 +1,6 @@
 {
-  "sha256": "9829887e99ec410dca6652e4f3f52af128338f8ba2adfc818fa702c248eaeef9",
-  "file": "Stelco-PDF_0.11.3_x64-setup.exe",
-  "notes": "Print on both sides of the paper: long edge or short edge, remembered for each printer. A printer that cannot turn the paper over keeps the choice off.",
-  "version": "0.11.3"
+  "sha256": "c3786ce70d81cb838945be526004e732f4c1915880b27670215781375de0ccee",
+  "file": "Stelco-PDF_0.11.4_x64-setup.exe",
+  "notes": "Added the Claude sidebar button to ask questions about the open PDF (whole document, current page, or selected area) using your Stelco Microsoft sign-in.",
+  "version": "0.11.4"
 }
