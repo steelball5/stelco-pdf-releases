@@ -1,6 +1,6 @@
 {
-  "sha256": "8d98875ca92678fb4c342389a4c3b53830c46968b7d654c7b31453c2b5b58090",
-  "file": "Stelco-PDF_0.11.5_x64-setup.exe",
-  "notes": "Fixes for the Dewey AI assistant sign-in token, response streaming, request schema, and error messages. The assistant is renamed to Dewey, with Dewey's icon pinned on the far right of the toolbar.",
-  "version": "0.11.5"
+  "sha256": "e9d894453cb43a0a5c8881e7b823f2e65c72839feccc85fad8fee85f6af74adb",
+  "file": "Stelco-PDF_0.11.6_x64-setup.exe",
+  "notes": "Dewey can edit the open PDF. Notes, highlights, shapes, and page turns or removals land together as one undo, and the assistant pane is warmer.",
+  "version": "0.11.6"
 }
