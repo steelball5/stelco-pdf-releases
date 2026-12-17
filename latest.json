@@ -1,6 +1,6 @@
 {
-  "sha256": "c3786ce70d81cb838945be526004e732f4c1915880b27670215781375de0ccee",
-  "file": "Stelco-PDF_0.11.4_x64-setup.exe",
-  "notes": "Added the Claude sidebar button to ask questions about the open PDF (whole document, current page, or selected area) using your Stelco Microsoft sign-in.",
-  "version": "0.11.4"
+  "sha256": "a5bcf2e848fab9210c99e6e6bb4942ed21723cabcc83ba70e02cc1957a781e1c",
+  "file": "Stelco-PDF_0.11.5_x64-setup.exe",
+  "notes": "The assistant in the sidebar is now Dewey, with his own button at the far right of the toolbar. Asking him a question works again: the sign-in, the request and the error messages were all fixed, so answers come back instead of failing quietly.",
+  "version": "0.11.5"
 }
