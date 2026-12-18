@@ -1,6 +1,6 @@
 {
-  "sha256": "e9d894453cb43a0a5c8881e7b823f2e65c72839feccc85fad8fee85f6af74adb",
-  "file": "Stelco-PDF_0.11.6_x64-setup.exe",
-  "notes": "Dewey can edit the open PDF. Notes, highlights, shapes, and page turns or removals land together as one undo, and the assistant pane is warmer.",
-  "version": "0.11.6"
+  "sha256": "43e28e3254872d6c77e3d5d70ca9334769610114a1c3d7ce95d09156cf58e689",
+  "file": "Stelco-PDF_0.11.7_x64-setup.exe",
+  "notes": "Digital Sign & Lock seals a PDF so it cannot be changed. Dewey reads the real page and places text exactly, and a long document can be sent again.",
+  "version": "0.11.7"
 }
